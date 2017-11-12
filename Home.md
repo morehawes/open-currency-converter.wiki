@@ -10,6 +10,15 @@ Open Currency Converter gets its data from the Open Exchange Rates website (whic
 
 To get your App Key [sign up on the Open Exchange Rates site](https://openexchangerates.org/signup/free "Sign Up - Open Exchange Rates"). Now head to your site's admin and under "Setting" you should click on "Open Currency". Enter the App Key into the appropriate field and Save the results.
 
-## Disclaimer
+### Disclaimer
 
 The exchange rate data is provided for free via the [Open Source Exchange Rates](http://openexchangerates.org/ "Open Source Exchange Rates") project. Its accuracy and availability are never guaranteed, and there's no warranty provided.
+
+## The Options Screen
+
+Once the plugin is activated two new administration screens will be present.
+
+* **Open Currency** - This appears under "Settings" and allows you to specify default settings for any currency conversion
+* **Exchange Rates** - Shown under the "Tools" menu, this displays the current exchange rates along with a list of all the valid exchange codes
+
+Before using this plugin it is highly recommended that you review the Options screen and change any values, as appropriate. You will also need to sign up for and enter an App Key before conversions will work.
